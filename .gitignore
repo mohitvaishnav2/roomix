@@ -1,0 +1,32 @@
+# ─── Xcode ────────────────────────────────────────────────────────────────────
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.buildlog
+build/
+
+# SPM build artifacts (keep Package.resolved for reproducible builds)
+.build/
+
+# ─── Config / Secrets (NEVER commit real API keys) ────────────────────────────
+RoomIX/Resources/Config.plist
+
+# ─── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ─── Python Backend ───────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+.env
+venv/
+.venv/
+.pytest_cache/
+backend/dataset/
+backend/models/*.h5
+backend/models/*.pkl
+backend/ml/artifacts/**/*.pth

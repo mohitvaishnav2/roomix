@@ -1,0 +1,32 @@
+{
+  "preferences": {
+    "budget": "low",
+    "preferred_colors": [
+      "neutral"
+    ],
+    "stated_preferences": [
+      "i prefer neutral colors and low budget options"
+    ]
+  },
+  "dislikes": [],
+  "history": [
+    {
+      "action": "generated_recommendations",
+      "culture": "Japanese",
+      "theme": "Minimal",
+      "furniture_count": 4,
+      "timestamp": 1773958966.482213
+    }
+  ],
+  "chat_summaries": [
+    {
+      "session_id": "live_test_001",
+      "summary": "assistant: Here are your **Japanese + Minimal** recommendations:\n\n**Furniture:**\n\u2022 Low tatami platform bed \u2014 Low tatami platform bed in bamboo, hinoki cypress finish. Essentialist, clean, intentional.\n\u2022 Sliding  | user: Compare Scandinavian Minimal vs Arabic Royal | assistant: **Comparison: Scandinavian + Minimal vs Arabic + Royal**\n\n**Materials:**\n\u2022 Scandinavian + Minimal: light oak, birch plywood, wool\n\u2022 Arabic + Royal: zellige tile, carved plaster, copper\n\n**Theme Vibe:* | user: What do you r",
+      "timestamp": 1773959147.815091
+    }
+  ],
+  "last_culture": "Japanese",
+  "last_theme": "Minimal",
+  "created_at": 1773958959.893265,
+  "updated_at": 1773959147.8150988
+}

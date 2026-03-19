@@ -1,0 +1,276 @@
+{
+  "Indian Traditional": {
+    "materials": [
+      "teak",
+      "rosewood",
+      "brass",
+      "marble",
+      "silk"
+    ],
+    "patterns": [
+      "paisley",
+      "mandala",
+      "jali lattice",
+      "block print"
+    ],
+    "colors": [
+      [
+        "#8B4513",
+        "Sandalwood"
+      ],
+      [
+        "#DAA520",
+        "Turmeric Gold"
+      ],
+      [
+        "#800020",
+        "Maroon"
+      ],
+      [
+        "#F5F5DC",
+        "Ivory"
+      ]
+    ],
+    "furniture": [
+      "Low diwan seating",
+      "Carved wooden jharokha shelf",
+      "Brass temple bell accent",
+      "Embroidered floor cushions"
+    ],
+    "lighting_style": "Warm, layered; brass lanterns and diyas"
+  },
+  "Japanese": {
+    "materials": [
+      "bamboo",
+      "hinoki cypress",
+      "rice paper",
+      "stone",
+      "linen"
+    ],
+    "patterns": [
+      "wabi-sabi texture",
+      "sashiko stitch",
+      "shoji grid"
+    ],
+    "colors": [
+      [
+        "#3D3D3D",
+        "Charcoal"
+      ],
+      [
+        "#F5F0E1",
+        "Rice Paper"
+      ],
+      [
+        "#6B8E6B",
+        "Matcha"
+      ],
+      [
+        "#D4A373",
+        "Warm Wood"
+      ]
+    ],
+    "furniture": [
+      "Low tatami platform bed",
+      "Sliding shoji room divider",
+      "Minimalist tansu chest",
+      "Zaisu floor chair"
+    ],
+    "lighting_style": "Soft, diffuse; paper lanterns and indirect LEDs"
+  },
+  "Arabic": {
+    "materials": [
+      "zellige tile",
+      "carved plaster",
+      "copper",
+      "walnut",
+      "velvet"
+    ],
+    "patterns": [
+      "geometric arabesque",
+      "star-and-cross tile",
+      "muqarnas motif"
+    ],
+    "colors": [
+      [
+        "#C8A951",
+        "Desert Gold"
+      ],
+      [
+        "#1B3A5C",
+        "Royal Blue"
+      ],
+      [
+        "#F0E6D3",
+        "Sand"
+      ],
+      [
+        "#6B3A2A",
+        "Henna"
+      ]
+    ],
+    "furniture": [
+      "Arched alcove bookshelf",
+      "Hammered copper tray table",
+      "Majlis floor sofa",
+      "Mosaic side table"
+    ],
+    "lighting_style": "Warm, ornamental; pierced metalwork lanterns"
+  },
+  "Mediterranean": {
+    "materials": [
+      "terracotta",
+      "wrought iron",
+      "natural stone",
+      "whitewashed plaster",
+      "olive wood"
+    ],
+    "patterns": [
+      "hand-painted tile",
+      "mosaic border",
+      "rustic texture"
+    ],
+    "colors": [
+      [
+        "#006994",
+        "Aegean Blue"
+      ],
+      [
+        "#FFFFFF",
+        "White"
+      ],
+      [
+        "#CC5500",
+        "Terracotta"
+      ],
+      [
+        "#808000",
+        "Olive"
+      ]
+    ],
+    "furniture": [
+      "Wrought-iron daybed",
+      "Terracotta urn planter",
+      "Rustic farmhouse dining table",
+      "Stone-top console"
+    ],
+    "lighting_style": "Bright natural light, outdoor transitions; iron pendant fixtures"
+  },
+  "Scandinavian": {
+    "materials": [
+      "light oak",
+      "birch plywood",
+      "wool",
+      "linen",
+      "concrete"
+    ],
+    "patterns": [
+      "clean lines",
+      "geometric minimalism",
+      "hygge texture"
+    ],
+    "colors": [
+      [
+        "#F5F5F0",
+        "Warm White"
+      ],
+      [
+        "#B8C4B8",
+        "Sage"
+      ],
+      [
+        "#2C3E50",
+        "Nordic Blue"
+      ],
+      [
+        "#D4A373",
+        "Pale Wood"
+      ]
+    ],
+    "furniture": [
+      "Curved linen sofa",
+      "Oak dining table with tapered legs",
+      "Modular shelving unit",
+      "Sheepskin accent chair"
+    ],
+    "lighting_style": "Maximise natural light; pendant clusters and floor lamps for hygge warmth"
+  },
+  "African": {
+    "materials": [
+      "mud cloth",
+      "woven sisal",
+      "ebony",
+      "copper",
+      "kente fabric"
+    ],
+    "patterns": [
+      "kuba cloth geometry",
+      "adinkra symbols",
+      "bold tribal stripe"
+    ],
+    "colors": [
+      [
+        "#8B4513",
+        "Earth Brown"
+      ],
+      [
+        "#DAA520",
+        "Sahara Gold"
+      ],
+      [
+        "#2F4F2F",
+        "Forest"
+      ],
+      [
+        "#CC3333",
+        "Laterite"
+      ]
+    ],
+    "furniture": [
+      "Hand-carved stool",
+      "Woven rattan pendant chair",
+      "Mud-cloth upholstered sofa",
+      "Bone-inlay side table"
+    ],
+    "lighting_style": "Warm, earthy; woven basket pendants and candlelight"
+  },
+  "Western Modern": {
+    "materials": [
+      "steel",
+      "glass",
+      "engineered veneer",
+      "leather",
+      "polished concrete"
+    ],
+    "patterns": [
+      "colour blocking",
+      "asymmetric composition",
+      "textured neutrals"
+    ],
+    "colors": [
+      [
+        "#333333",
+        "Charcoal"
+      ],
+      [
+        "#FFFFFF",
+        "White"
+      ],
+      [
+        "#4A90D9",
+        "Accent Blue"
+      ],
+      [
+        "#F5E6CC",
+        "Warm Beige"
+      ]
+    ],
+    "furniture": [
+      "L-shaped sectional sofa",
+      "Glass and steel coffee table",
+      "Floating media console",
+      "Leather lounge chair"
+    ],
+    "lighting_style": "Clean, layered; recessed LEDs with statement pendants"
+  }
+}

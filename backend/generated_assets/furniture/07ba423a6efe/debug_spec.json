@@ -1,0 +1,33 @@
+{
+  "category": "sofa",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions": {
+    "width": 200.0,
+    "depth": 85.0,
+    "height": 82.0
+  },
+  "materials": [
+    {
+      "material_type": "leather",
+      "color_name": "cognac",
+      "color_hex": "#C07040",
+      "roughness": 0.35,
+      "metallic": 0.0,
+      "part_name": "body"
+    }
+  ],
+  "components": [],
+  "leg_style": "straight",
+  "leg_count": 4,
+  "arm_style": "square",
+  "back_style": "low",
+  "cushion_count": 3,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"Create a cognac leather sofa\"",
+  "confidence": 0.75,
+  "reference_image_used": false
+}

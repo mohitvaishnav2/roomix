@@ -1,0 +1,46 @@
+{
+  "request_id": "a397932ab01c",
+  "category": "unknown",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions_cm": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 60.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "wood",
+      "color": "oak",
+      "color_hex": "#C8A96E"
+    }
+  ],
+  "features": {
+    "leg_style": "straight",
+    "leg_count": 4,
+    "arm_style": "none",
+    "back_style": "none",
+    "cushion_count": 0,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/a397932ab01c/model.glb",
+      "size": 1256
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/a397932ab01c/model.usdz",
+      "size": 1561
+    }
+  ],
+  "confidence": 0.6,
+  "fallback_used": true,
+  "generation_notes": "Procedural unknown generated | with modern style | materials: oak wood | FALLBACK: category unrecognized, used generic box",
+  "created_at": "2026-03-19T22:58:06.842705"
+}

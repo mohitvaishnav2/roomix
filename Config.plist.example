@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- OpenAI API key for AI design recommendations and chatbot -->
+    <key>OPENAI_API_KEY</key>
+    <string>YOUR_OPENAI_API_KEY_HERE</string>
+
+    <!-- Base URL for the RoomIX Python backend (no trailing slash) -->
+    <key>BACKEND_BASE_URL</key>
+    <string>http://localhost:8000</string>
+</dict>
+</plist>

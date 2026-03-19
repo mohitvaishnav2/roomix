@@ -1,0 +1,46 @@
+{
+  "request_id": "54a21a77f6a9",
+  "category": "coffee_table",
+  "subcategory": "",
+  "style": "minimal",
+  "dimensions_cm": {
+    "width": 120.0,
+    "depth": 60.0,
+    "height": 42.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "wood",
+      "color": "walnut",
+      "color_hex": "#5C4033"
+    }
+  ],
+  "features": {
+    "leg_style": "straight",
+    "leg_count": 4,
+    "arm_style": "none",
+    "back_style": "none",
+    "cushion_count": 0,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/54a21a77f6a9/model.glb",
+      "size": 4736
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/54a21a77f6a9/model.usdz",
+      "size": 10438
+    }
+  ],
+  "confidence": 0.85,
+  "fallback_used": false,
+  "generation_notes": "Procedural coffee_table generated | with minimal style | materials: walnut wood",
+  "created_at": "2026-03-19T21:54:21.425718"
+}

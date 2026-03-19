@@ -1,0 +1,46 @@
+{
+  "request_id": "04d3adee3047",
+  "category": "bed",
+  "subcategory": "platform",
+  "style": "japanese",
+  "dimensions_cm": {
+    "width": 180.0,
+    "depth": 210.0,
+    "height": 45.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "wood",
+      "color": "walnut",
+      "color_hex": "#5C4033"
+    }
+  ],
+  "features": {
+    "leg_style": "none",
+    "leg_count": 0,
+    "arm_style": "none",
+    "back_style": "high",
+    "cushion_count": 0,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/04d3adee3047/model.glb",
+      "size": 2556
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/04d3adee3047/model.usdz",
+      "size": 4263
+    }
+  ],
+  "confidence": 0.85,
+  "fallback_used": false,
+  "generation_notes": "Procedural bed generated | with japanese style | materials: walnut wood",
+  "created_at": "2026-03-19T22:58:06.829675"
+}

@@ -1,0 +1,41 @@
+{
+  "category": "chair",
+  "subcategory": "",
+  "style": "royal",
+  "dimensions": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 85.0
+  },
+  "materials": [
+    {
+      "material_type": "velvet",
+      "color_name": "blue velvet",
+      "color_hex": "#1A3A6A",
+      "roughness": 0.65,
+      "metallic": 0.02,
+      "part_name": "body"
+    },
+    {
+      "material_type": "metal",
+      "color_name": "black metal",
+      "color_hex": "#1C1C1C",
+      "roughness": 0.25,
+      "metallic": 0.85,
+      "part_name": "legs"
+    }
+  ],
+  "components": [],
+  "leg_style": "cabriole",
+  "leg_count": 4,
+  "arm_style": "none",
+  "back_style": "none",
+  "cushion_count": 0,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"Make a royal classic chair with velvet and gold legs\"",
+  "confidence": 0.85,
+  "reference_image_used": false
+}

@@ -1,0 +1,33 @@
+{
+  "category": "wardrobe",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions": {
+    "width": 120.0,
+    "depth": 60.0,
+    "height": 200.0
+  },
+  "materials": [
+    {
+      "material_type": "leather",
+      "color_name": "cognac",
+      "color_hex": "#C07040",
+      "roughness": 0.35,
+      "metallic": 0.0,
+      "part_name": "body"
+    }
+  ],
+  "components": [],
+  "leg_style": "straight",
+  "leg_count": 4,
+  "arm_style": "none",
+  "back_style": "none",
+  "cushion_count": 0,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"Make a black Italian grain wardrobe from this poster\"",
+  "confidence": 0.75,
+  "reference_image_used": false
+}

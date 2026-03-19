@@ -1,0 +1,46 @@
+{
+  "request_id": "f4822290fea8",
+  "category": "wardrobe",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions_cm": {
+    "width": 120.0,
+    "depth": 60.0,
+    "height": 200.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "leather",
+      "color": "cognac",
+      "color_hex": "#C07040"
+    }
+  ],
+  "features": {
+    "leg_style": "straight",
+    "leg_count": 4,
+    "arm_style": "none",
+    "back_style": "none",
+    "cushion_count": 0,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/f4822290fea8/model.glb",
+      "size": 7564
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/f4822290fea8/model.usdz",
+      "size": 16714
+    }
+  ],
+  "confidence": 0.75,
+  "fallback_used": false,
+  "generation_notes": "Procedural wardrobe generated | with modern style | materials: cognac leather",
+  "created_at": "2026-03-19T22:58:06.806037"
+}

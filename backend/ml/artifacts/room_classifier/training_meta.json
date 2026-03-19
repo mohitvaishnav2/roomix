@@ -1,0 +1,88 @@
+{
+  "model": "mobilenet_v3_small",
+  "classes": [
+    "Bathroom",
+    "Bedroom",
+    "Dining",
+    "Kitchen",
+    "LivingRoom"
+  ],
+  "num_classes": 5,
+  "best_val_acc": 0.8742,
+  "epochs_trained": 10,
+  "total_train_images": 3674,
+  "total_val_images": 787,
+  "training_time_sec": 298.9,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7473,
+      "train_acc": 0.7169,
+      "val_acc": 0.8056,
+      "lr": 0.000976
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4493,
+      "train_acc": 0.8351,
+      "val_acc": 0.859,
+      "lr": 0.000905
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3528,
+      "train_acc": 0.8683,
+      "val_acc": 0.8551,
+      "lr": 0.000794
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2671,
+      "train_acc": 0.9015,
+      "val_acc": 0.8374,
+      "lr": 0.000655
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1997,
+      "train_acc": 0.9281,
+      "val_acc": 0.8361,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1586,
+      "train_acc": 0.9453,
+      "val_acc": 0.8577,
+      "lr": 0.000345
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1149,
+      "train_acc": 0.9611,
+      "val_acc": 0.8666,
+      "lr": 0.000206
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0758,
+      "train_acc": 0.9741,
+      "val_acc": 0.8729,
+      "lr": 9.5e-05
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.061,
+      "train_acc": 0.9785,
+      "val_acc": 0.8742,
+      "lr": 2.4e-05
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0478,
+      "train_acc": 0.9875,
+      "val_acc": 0.8729,
+      "lr": 0.0
+    }
+  ]
+}

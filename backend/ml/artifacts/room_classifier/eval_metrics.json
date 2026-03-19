@@ -1,0 +1,81 @@
+{
+  "accuracy": 0.8695,
+  "macro_f1": 0.872,
+  "per_class": {
+    "Bathroom": {
+      "precision": 0.8812,
+      "recall": 0.9271,
+      "f1": 0.9036,
+      "support": 96
+    },
+    "Bedroom": {
+      "precision": 0.9209,
+      "recall": 0.8956,
+      "f1": 0.9081,
+      "support": 182
+    },
+    "Dining": {
+      "precision": 0.8482,
+      "recall": 0.8617,
+      "f1": 0.8549,
+      "support": 188
+    },
+    "Kitchen": {
+      "precision": 0.8643,
+      "recall": 0.8403,
+      "f1": 0.8521,
+      "support": 144
+    },
+    "LivingRoom": {
+      "precision": 0.8389,
+      "recall": 0.8436,
+      "f1": 0.8412,
+      "support": 179
+    }
+  },
+  "confusion_matrix": [
+    [
+      89,
+      3,
+      0,
+      3,
+      1
+    ],
+    [
+      3,
+      163,
+      2,
+      3,
+      11
+    ],
+    [
+      0,
+      3,
+      162,
+      9,
+      14
+    ],
+    [
+      5,
+      1,
+      14,
+      121,
+      3
+    ],
+    [
+      4,
+      7,
+      13,
+      4,
+      151
+    ]
+  ],
+  "class_names": [
+    "Bathroom",
+    "Bedroom",
+    "Dining",
+    "Kitchen",
+    "LivingRoom"
+  ],
+  "total_samples": 789
+}

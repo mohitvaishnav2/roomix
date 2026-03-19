@@ -1,0 +1,33 @@
+{
+  "category": "unknown",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 60.0
+  },
+  "materials": [
+    {
+      "material_type": "wood",
+      "color_name": "oak",
+      "color_hex": "#C8A96E",
+      "roughness": 0.55,
+      "metallic": 0.0,
+      "part_name": "body"
+    }
+  ],
+  "components": [],
+  "leg_style": "straight",
+  "leg_count": 4,
+  "arm_style": "none",
+  "back_style": "none",
+  "cushion_count": 0,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"\" | Category could not be determined — using generic box.",
+  "confidence": 0.6,
+  "reference_image_used": false
+}

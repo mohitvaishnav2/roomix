@@ -1,0 +1,46 @@
+{
+  "request_id": "be590bb8ef7b",
+  "category": "sofa",
+  "subcategory": "",
+  "style": "modern",
+  "dimensions_cm": {
+    "width": 200.0,
+    "depth": 85.0,
+    "height": 82.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "leather",
+      "color": "cognac",
+      "color_hex": "#C07040"
+    }
+  ],
+  "features": {
+    "leg_style": "straight",
+    "leg_count": 4,
+    "arm_style": "square",
+    "back_style": "low",
+    "cushion_count": 3,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/be590bb8ef7b/model.glb",
+      "size": 7880
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/be590bb8ef7b/model.usdz",
+      "size": 18512
+    }
+  ],
+  "confidence": 0.75,
+  "fallback_used": false,
+  "generation_notes": "Procedural sofa generated | with modern style | materials: cognac leather",
+  "created_at": "2026-03-19T22:58:06.795288"
+}

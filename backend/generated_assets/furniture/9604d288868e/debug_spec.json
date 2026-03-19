@@ -1,0 +1,33 @@
+{
+  "category": "bed",
+  "subcategory": "platform",
+  "style": "japanese",
+  "dimensions": {
+    "width": 180.0,
+    "depth": 210.0,
+    "height": 45.0
+  },
+  "materials": [
+    {
+      "material_type": "wood",
+      "color_name": "walnut",
+      "color_hex": "#5C4033",
+      "roughness": 0.55,
+      "metallic": 0.0,
+      "part_name": "body"
+    }
+  ],
+  "components": [],
+  "leg_style": "none",
+  "leg_count": 0,
+  "arm_style": "none",
+  "back_style": "high",
+  "cushion_count": 0,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"Create a Japanese-style low bed in light oak\"",
+  "confidence": 0.85,
+  "reference_image_used": false
+}

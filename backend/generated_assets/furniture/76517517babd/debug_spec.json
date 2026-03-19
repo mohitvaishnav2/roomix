@@ -1,0 +1,33 @@
+{
+  "category": "coffee_table",
+  "subcategory": "",
+  "style": "minimal",
+  "dimensions": {
+    "width": 120.0,
+    "depth": 60.0,
+    "height": 42.0
+  },
+  "materials": [
+    {
+      "material_type": "wood",
+      "color_name": "walnut",
+      "color_hex": "#5C4033",
+      "roughness": 0.55,
+      "metallic": 0.0,
+      "part_name": "body"
+    }
+  ],
+  "components": [],
+  "leg_style": "straight",
+  "leg_count": 4,
+  "arm_style": "none",
+  "back_style": "none",
+  "cushion_count": 0,
+  "has_storage": false,
+  "has_drawers": 0,
+  "shelf_count": 0,
+  "door_count": 0,
+  "design_notes": "Parsed from: \"Generate a walnut wood coffee table, minimal style, 120x60 cm\"",
+  "confidence": 0.85,
+  "reference_image_used": false
+}

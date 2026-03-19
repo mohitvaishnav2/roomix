@@ -1,0 +1,88 @@
+{
+  "model": "mobilenet_v3_small",
+  "classes": [
+    "boho",
+    "industrial",
+    "minimalist",
+    "modern",
+    "scandinavian"
+  ],
+  "num_classes": 5,
+  "best_val_acc": 0.5339,
+  "epochs_trained": 10,
+  "total_train_images": 2648,
+  "total_val_images": 663,
+  "training_time_sec": 276.0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2909,
+      "train_acc": 0.4562,
+      "val_acc": 0.3801,
+      "lr": 0.000976
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0632,
+      "train_acc": 0.5759,
+      "val_acc": 0.4887,
+      "lr": 0.000905
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.956,
+      "train_acc": 0.6152,
+      "val_acc": 0.4962,
+      "lr": 0.000794
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8063,
+      "train_acc": 0.6858,
+      "val_acc": 0.4872,
+      "lr": 0.000655
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6734,
+      "train_acc": 0.7424,
+      "val_acc": 0.5173,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5454,
+      "train_acc": 0.7976,
+      "val_acc": 0.4977,
+      "lr": 0.000345
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.4383,
+      "train_acc": 0.8353,
+      "val_acc": 0.5083,
+      "lr": 0.000206
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3583,
+      "train_acc": 0.8663,
+      "val_acc": 0.5339,
+      "lr": 9.5e-05
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.295,
+      "train_acc": 0.8943,
+      "val_acc": 0.5204,
+      "lr": 2.4e-05
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.2591,
+      "train_acc": 0.9082,
+      "val_acc": 0.5309,
+      "lr": 0.0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "Gen Z": {
+    "vibe": "Playful, expressive, sustainable; mixes vintage and modern",
+    "modifiers": {
+      "color_temp": "warm-vibrant",
+      "formality": "casual",
+      "material_vibe": "eco + thrifted"
+    },
+    "accents": [
+      "neon sign art piece",
+      "terrazzo tray",
+      "recycled glass vase"
+    ]
+  },
+  "Royal": {
+    "vibe": "Opulent, rich, heritage-driven; layered textiles and ornament",
+    "modifiers": {
+      "color_temp": "warm-deep",
+      "formality": "formal",
+      "material_vibe": "velvet + gold + marble"
+    },
+    "accents": [
+      "gilded mirror frame",
+      "crystal chandelier",
+      "tufted ottoman"
+    ]
+  },
+  "Classic": {
+    "vibe": "Timeless, balanced, symmetrical; quality over trend",
+    "modifiers": {
+      "color_temp": "neutral-warm",
+      "formality": "semi-formal",
+      "material_vibe": "wood + linen + stone"
+    },
+    "accents": [
+      "pedestal plant stand",
+      "framed botanical prints",
+      "porcelain table lamp"
+    ]
+  },
+  "Minimal": {
+    "vibe": "Essentialist, clean, intentional; negative space as design tool",
+    "modifiers": {
+      "color_temp": "cool-neutral",
+      "formality": "restrained",
+      "material_vibe": "monochrome + matte"
+    },
+    "accents": [
+      "single sculptural object",
+      "recessed shelf with one book",
+      "hidden-handle storage"
+    ]
+  }
+}

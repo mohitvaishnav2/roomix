@@ -1,0 +1,52 @@
+{
+  "request_id": "d894d99d69eb",
+  "category": "chair",
+  "subcategory": "",
+  "style": "royal",
+  "dimensions_cm": {
+    "width": 60.0,
+    "depth": 60.0,
+    "height": 85.0
+  },
+  "materials": [
+    {
+      "part": "body",
+      "type": "velvet",
+      "color": "blue velvet",
+      "color_hex": "#1A3A6A"
+    },
+    {
+      "part": "legs",
+      "type": "metal",
+      "color": "black metal",
+      "color_hex": "#1C1C1C"
+    }
+  ],
+  "features": {
+    "leg_style": "cabriole",
+    "leg_count": 4,
+    "arm_style": "none",
+    "back_style": "none",
+    "cushion_count": 0,
+    "has_storage": false,
+    "drawers": 0,
+    "shelves": 0,
+    "doors": 0
+  },
+  "artifacts": [
+    {
+      "format": "glb",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/d894d99d69eb/model.glb",
+      "size": 5056
+    },
+    {
+      "format": "usdz",
+      "path": "/Users/msk/roomix/backend/generated_assets/furniture/d894d99d69eb/model.usdz",
+      "size": 11873
+    }
+  ],
+  "confidence": 0.85,
+  "fallback_used": false,
+  "generation_notes": "Procedural chair generated | with royal style | materials: blue velvet velvet, black metal metal",
+  "created_at": "2026-03-19T21:54:21.444361"
+}

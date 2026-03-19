@@ -1,0 +1,81 @@
+{
+  "accuracy": 0.5326,
+  "macro_f1": 0.5179,
+  "per_class": {
+    "boho": {
+      "precision": 0.6324,
+      "recall": 0.7049,
+      "f1": 0.6667,
+      "support": 183
+    },
+    "industrial": {
+      "precision": 0.6178,
+      "recall": 0.686,
+      "f1": 0.6501,
+      "support": 172
+    },
+    "minimalist": {
+      "precision": 0.3696,
+      "recall": 0.34,
+      "f1": 0.3542,
+      "support": 150
+    },
+    "modern": {
+      "precision": 0.5056,
+      "recall": 0.4461,
+      "f1": 0.474,
+      "support": 204
+    },
+    "scandinavian": {
+      "precision": 0.4522,
+      "recall": 0.437,
+      "f1": 0.4444,
+      "support": 119
+    }
+  },
+  "confusion_matrix": [
+    [
+      129,
+      19,
+      8,
+      16,
+      11
+    ],
+    [
+      20,
+      118,
+      11,
+      21,
+      2
+    ],
+    [
+      12,
+      16,
+      51,
+      35,
+      36
+    ],
+    [
+      30,
+      30,
+      39,
+      91,
+      14
+    ],
+    [
+      13,
+      8,
+      29,
+      17,
+      52
+    ]
+  ],
+  "class_names": [
+    "boho",
+    "industrial",
+    "minimalist",
+    "modern",
+    "scandinavian"
+  ],
+  "total_samples": 828
+}

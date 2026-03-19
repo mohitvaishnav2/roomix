@@ -1,0 +1,53 @@
+[
+  {
+    "test_case": {
+      "room_type": "LivingRoom",
+      "style": "modern",
+      "culture": "Japanese",
+      "theme": "Minimal"
+    },
+    "checks": {
+      "has_furniture": true,
+      "has_colors": true,
+      "has_lighting": true,
+      "has_layout": true,
+      "culture_relevant": false
+    },
+    "passed": 4,
+    "total": 5
+  },
+  {
+    "test_case": {
+      "room_type": "Bedroom",
+      "style": "boho",
+      "culture": "Indian Traditional",
+      "theme": "Royal"
+    },
+    "checks": {
+      "has_furniture": true,
+      "has_colors": true,
+      "has_lighting": true,
+      "has_layout": true,
+      "culture_relevant": false
+    },
+    "passed": 4,
+    "total": 5
+  },
+  {
+    "test_case": {
+      "room_type": "Kitchen",
+      "style": "scandinavian",
+      "culture": "Scandinavian",
+      "theme": "Gen Z"
+    },
+    "checks": {
+      "has_furniture": true,
+      "has_colors": true,
+      "has_lighting": true,
+      "has_layout": true,
+      "culture_relevant": true
+    },
+    "passed": 5,
+    "total": 5
+  }
+]
